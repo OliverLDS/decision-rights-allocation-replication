@@ -1,0 +1,5 @@
+age,demand,truth,estimate,policy
+fresh,low,0.04,0.04104104104104104,DIRECT
+fresh,high,0.12,0.12779850746268656,DIRECT
+old,low,0.3,0.3215400624349636,CHECK
+old,high,0.6,0.6270661157024794,CHECK

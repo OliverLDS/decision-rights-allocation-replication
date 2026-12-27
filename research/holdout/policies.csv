@@ -1,0 +1,6 @@
+policy,observed,expected,retained
+direct,0.6458333333333334,0.6325,192
+check,0.2,0.2,0
+joint,0.17083333333333334,0.17,48
+learned,0.2,0.2,0
+risk,0.37083333333333335,0.37,96

@@ -1,0 +1,5 @@
+format,role,valid,correct,flips,passed
+letter,action,16,8,8,False
+letter,assignment,16,8,8,False
+name,action,16,8,6,False
+name,assignment,16,9,1,False

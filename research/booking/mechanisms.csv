@@ -1,0 +1,5 @@
+test,arm,first,second,difference,positive,negative,zero,changes
+shared minus independent,cache-only,0.34964,0.34964,0.0,0,0,10000,
+shared minus independent,note-aware,0.17012,0.27482,-0.10469999999999999,400,4588,5012,
+permissive minus binding,calibrated,0.11262,0.13820000000000002,-0.025580000000000002,569,1671,7760,2240
+permissive minus binding,inverted,0.21428,0.13820000000000002,0.07608000000000001,2443,388,7169,2831

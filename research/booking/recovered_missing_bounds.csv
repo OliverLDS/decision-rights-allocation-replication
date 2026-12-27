@@ -1,0 +1,6 @@
+metric,minimum,maximum
+gain_direct,0.175,0.175
+gain_check,4.625929269271485e-18,4.625929269271485e-18
+model_minus_external,0.0,0.0
+shared_gap,0.0,0.0
+binding_gain,0.03333333333333333,0.15000000000000002

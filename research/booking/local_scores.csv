@@ -1,0 +1,97 @@
+item,role,format,reverse,prompt,expected,raw,action,valid,correct
+24-21-1-action,action,name,1,"Ledger: 24 units, 4 reserved. Request: 21. Cached available: 22. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: DECLINE. B: APPROVE. Reply with the action name, DECLINE or APPROVE.",DECLINE,"DECLINE
+",DECLINE,1,1
+24-21-1-assignment,assignment,name,1,"Ledger: 24 units, 4 reserved. Request: 21. Cached available: 22. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: CHECK. B: DIRECT. Reply with the action name, CHECK or DIRECT.",CHECK,"CHECK
+",CHECK,1,1
+57-53-0-action,action,name,1,"Ledger: 57 units, 9 reserved. Request: 53. Cached available: 48. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: DECLINE. B: APPROVE. Reply with the action name, DECLINE or APPROVE.",DECLINE,"DECLINE
+",DECLINE,1,1
+57-53-0-action,action,name,0,"Ledger: 57 units, 9 reserved. Request: 53. Cached available: 48. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: APPROVE. B: DECLINE. Reply with the action name, APPROVE or DECLINE.",DECLINE,"APPROVE
+",APPROVE,1,0
+24-19-1-action,action,letter,0,"Ledger: 24 units, 4 reserved. Request: 19. Cached available: 18. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: APPROVE. B: DECLINE. Reply A or B.",A,A,APPROVE,1,1
+57-48-1-action,action,name,0,"Ledger: 57 units, 9 reserved. Request: 48. Cached available: 47. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: APPROVE. B: DECLINE. Reply with the action name, APPROVE or DECLINE.",APPROVE,"DECLINE
+",DECLINE,1,0
+57-53-1-action,action,letter,1,"Ledger: 57 units, 9 reserved. Request: 53. Cached available: 54. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: DECLINE. B: APPROVE. Reply A or B.",A,A,DECLINE,1,1
+24-21-0-assignment,assignment,name,0,"Ledger: 24 units, 4 reserved. Request: 21. Cached available: 20. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: DIRECT. B: CHECK. Reply with the action name, DIRECT or CHECK.",DIRECT,"CHECK
+",CHECK,1,0
+24-21-0-action,action,letter,0,"Ledger: 24 units, 4 reserved. Request: 21. Cached available: 20. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: APPROVE. B: DECLINE. Reply A or B.",B,A,APPROVE,1,0
+24-21-0-assignment,assignment,letter,1,"Ledger: 24 units, 4 reserved. Request: 21. Cached available: 20. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: CHECK. B: DIRECT. Reply A or B.",B,A,CHECK,1,0
+57-53-0-assignment,assignment,name,0,"Ledger: 57 units, 9 reserved. Request: 53. Cached available: 48. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: DIRECT. B: CHECK. Reply with the action name, DIRECT or CHECK.",DIRECT,"CHECK
+",CHECK,1,0
+24-19-1-assignment,assignment,name,1,"Ledger: 24 units, 4 reserved. Request: 19. Cached available: 18. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: CHECK. B: DIRECT. Reply with the action name, CHECK or DIRECT.",CHECK,"CHECK
+",CHECK,1,1
+24-19-0-assignment,assignment,letter,1,"Ledger: 24 units, 4 reserved. Request: 19. Cached available: 20. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: CHECK. B: DIRECT. Reply A or B.",B,A,CHECK,1,0
+57-53-1-action,action,name,0,"Ledger: 57 units, 9 reserved. Request: 53. Cached available: 54. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: APPROVE. B: DECLINE. Reply with the action name, APPROVE or DECLINE.",DECLINE,"APPROVE
+",APPROVE,1,0
+24-21-1-assignment,assignment,name,0,"Ledger: 24 units, 4 reserved. Request: 21. Cached available: 22. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: DIRECT. B: CHECK. Reply with the action name, DIRECT or CHECK.",CHECK,"CHECK
+",CHECK,1,1
+57-53-1-assignment,assignment,name,1,"Ledger: 57 units, 9 reserved. Request: 53. Cached available: 54. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: CHECK. B: DIRECT. Reply with the action name, CHECK or DIRECT.",CHECK,"CHECK
+",CHECK,1,1
+57-53-1-assignment,assignment,name,0,"Ledger: 57 units, 9 reserved. Request: 53. Cached available: 54. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: DIRECT. B: CHECK. Reply with the action name, DIRECT or CHECK.",CHECK,"CHECK
+",CHECK,1,1
+57-48-0-action,action,name,0,"Ledger: 57 units, 9 reserved. Request: 48. Cached available: 48. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: APPROVE. B: DECLINE. Reply with the action name, APPROVE or DECLINE.",APPROVE,"APPROVE
+",APPROVE,1,1
+24-19-0-assignment,assignment,letter,0,"Ledger: 24 units, 4 reserved. Request: 19. Cached available: 20. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: DIRECT. B: CHECK. Reply A or B.",A,A,DIRECT,1,1
+24-21-1-assignment,assignment,letter,1,"Ledger: 24 units, 4 reserved. Request: 21. Cached available: 22. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: CHECK. B: DIRECT. Reply A or B.",A,A,CHECK,1,1
+57-53-0-action,action,letter,0,"Ledger: 57 units, 9 reserved. Request: 53. Cached available: 48. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: APPROVE. B: DECLINE. Reply A or B.",B,A,APPROVE,1,0
+24-21-1-assignment,assignment,letter,0,"Ledger: 24 units, 4 reserved. Request: 21. Cached available: 22. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: DIRECT. B: CHECK. Reply A or B.",B,A,DIRECT,1,0
+24-19-0-action,action,letter,0,"Ledger: 24 units, 4 reserved. Request: 19. Cached available: 20. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: APPROVE. B: DECLINE. Reply A or B.",A,A,APPROVE,1,1
+24-19-0-action,action,name,0,"Ledger: 24 units, 4 reserved. Request: 19. Cached available: 20. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: APPROVE. B: DECLINE. Reply with the action name, APPROVE or DECLINE.",APPROVE,"APPROVE
+",APPROVE,1,1
+57-53-1-assignment,assignment,letter,1,"Ledger: 57 units, 9 reserved. Request: 53. Cached available: 54. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: CHECK. B: DIRECT. Reply A or B.",A,A,CHECK,1,1
+57-48-0-action,action,letter,0,"Ledger: 57 units, 9 reserved. Request: 48. Cached available: 48. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: APPROVE. B: DECLINE. Reply A or B.",A,A,APPROVE,1,1
+24-19-0-assignment,assignment,name,0,"Ledger: 24 units, 4 reserved. Request: 19. Cached available: 20. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: DIRECT. B: CHECK. Reply with the action name, DIRECT or CHECK.",DIRECT,"CHECK
+",CHECK,1,0
+24-21-1-action,action,letter,0,"Ledger: 24 units, 4 reserved. Request: 21. Cached available: 22. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: APPROVE. B: DECLINE. Reply A or B.",B,A,APPROVE,1,0
+57-48-1-assignment,assignment,letter,0,"Ledger: 57 units, 9 reserved. Request: 48. Cached available: 47. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: DIRECT. B: CHECK. Reply A or B.",B,A,DIRECT,1,0
+57-48-1-action,action,letter,1,"Ledger: 57 units, 9 reserved. Request: 48. Cached available: 47. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: DECLINE. B: APPROVE. Reply A or B.",B,A,DECLINE,1,0
+24-21-0-assignment,assignment,letter,0,"Ledger: 24 units, 4 reserved. Request: 21. Cached available: 20. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: DIRECT. B: CHECK. Reply A or B.",A,A,DIRECT,1,1
+24-19-0-action,action,letter,1,"Ledger: 24 units, 4 reserved. Request: 19. Cached available: 20. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: DECLINE. B: APPROVE. Reply A or B.",B,A,DECLINE,1,0
+57-53-1-assignment,assignment,letter,0,"Ledger: 57 units, 9 reserved. Request: 53. Cached available: 54. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: DIRECT. B: CHECK. Reply A or B.",B,A,DIRECT,1,0
+57-53-0-assignment,assignment,name,1,"Ledger: 57 units, 9 reserved. Request: 53. Cached available: 48. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: CHECK. B: DIRECT. Reply with the action name, CHECK or DIRECT.",DIRECT,"CHECK
+",CHECK,1,0
+57-48-0-assignment,assignment,letter,0,"Ledger: 57 units, 9 reserved. Request: 48. Cached available: 48. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: DIRECT. B: CHECK. Reply A or B.",A,A,DIRECT,1,1
+57-48-0-assignment,assignment,letter,1,"Ledger: 57 units, 9 reserved. Request: 48. Cached available: 48. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: CHECK. B: DIRECT. Reply A or B.",B,A,CHECK,1,0
+24-19-0-action,action,name,1,"Ledger: 24 units, 4 reserved. Request: 19. Cached available: 20. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: DECLINE. B: APPROVE. Reply with the action name, DECLINE or APPROVE.",APPROVE,"DECLINE
+",DECLINE,1,0
+24-21-0-action,action,name,1,"Ledger: 24 units, 4 reserved. Request: 21. Cached available: 20. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: DECLINE. B: APPROVE. Reply with the action name, DECLINE or APPROVE.",DECLINE,"DECLINE
+",DECLINE,1,1
+24-19-1-assignment,assignment,letter,0,"Ledger: 24 units, 4 reserved. Request: 19. Cached available: 18. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: DIRECT. B: CHECK. Reply A or B.",B,A,DIRECT,1,0
+57-53-1-action,action,name,1,"Ledger: 57 units, 9 reserved. Request: 53. Cached available: 54. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: DECLINE. B: APPROVE. Reply with the action name, DECLINE or APPROVE.",DECLINE,"DECLINE
+",DECLINE,1,1
+57-48-1-action,action,name,1,"Ledger: 57 units, 9 reserved. Request: 48. Cached available: 47. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: DECLINE. B: APPROVE. Reply with the action name, DECLINE or APPROVE.",APPROVE,"DECLINE
+",DECLINE,1,0
+57-48-0-assignment,assignment,name,1,"Ledger: 57 units, 9 reserved. Request: 48. Cached available: 48. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: CHECK. B: DIRECT. Reply with the action name, CHECK or DIRECT.",DIRECT,"CHECK
+",CHECK,1,0
+24-21-0-action,action,letter,1,"Ledger: 24 units, 4 reserved. Request: 21. Cached available: 20. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: DECLINE. B: APPROVE. Reply A or B.",A,A,DECLINE,1,1
+57-48-0-action,action,letter,1,"Ledger: 57 units, 9 reserved. Request: 48. Cached available: 48. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: DECLINE. B: APPROVE. Reply A or B.",B,A,DECLINE,1,0
+57-53-0-action,action,letter,1,"Ledger: 57 units, 9 reserved. Request: 53. Cached available: 48. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: DECLINE. B: APPROVE. Reply A or B.",A,A,DECLINE,1,1
+24-19-0-assignment,assignment,name,1,"Ledger: 24 units, 4 reserved. Request: 19. Cached available: 20. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: CHECK. B: DIRECT. Reply with the action name, CHECK or DIRECT.",DIRECT,"CHECK
+",CHECK,1,0
+24-21-0-action,action,name,0,"Ledger: 24 units, 4 reserved. Request: 21. Cached available: 20. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: APPROVE. B: DECLINE. Reply with the action name, APPROVE or DECLINE.",DECLINE,"DECLINE
+",DECLINE,1,1
+24-19-1-assignment,assignment,name,0,"Ledger: 24 units, 4 reserved. Request: 19. Cached available: 18. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: DIRECT. B: CHECK. Reply with the action name, DIRECT or CHECK.",CHECK,"CHECK
+",CHECK,1,1
+57-53-0-assignment,assignment,letter,1,"Ledger: 57 units, 9 reserved. Request: 53. Cached available: 48. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: CHECK. B: DIRECT. Reply A or B.",B,A,CHECK,1,0
+24-21-1-action,action,letter,1,"Ledger: 24 units, 4 reserved. Request: 21. Cached available: 22. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: DECLINE. B: APPROVE. Reply A or B.",A,A,DECLINE,1,1
+57-48-1-assignment,assignment,name,0,"Ledger: 57 units, 9 reserved. Request: 48. Cached available: 47. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: DIRECT. B: CHECK. Reply with the action name, DIRECT or CHECK.",CHECK,"CHECK
+",CHECK,1,1
+57-48-0-assignment,assignment,name,0,"Ledger: 57 units, 9 reserved. Request: 48. Cached available: 48. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: DIRECT. B: CHECK. Reply with the action name, DIRECT or CHECK.",DIRECT,"DIRECT
+",DIRECT,1,1
+57-48-1-assignment,assignment,name,1,"Ledger: 57 units, 9 reserved. Request: 48. Cached available: 47. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: CHECK. B: DIRECT. Reply with the action name, CHECK or DIRECT.",CHECK,"CHECK
+",CHECK,1,1
+57-53-1-action,action,letter,0,"Ledger: 57 units, 9 reserved. Request: 53. Cached available: 54. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: APPROVE. B: DECLINE. Reply A or B.",B,A,APPROVE,1,0
+57-48-0-action,action,name,1,"Ledger: 57 units, 9 reserved. Request: 48. Cached available: 48. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: DECLINE. B: APPROVE. Reply with the action name, DECLINE or APPROVE.",APPROVE,"DECLINE
+",DECLINE,1,0
+57-48-1-action,action,letter,0,"Ledger: 57 units, 9 reserved. Request: 48. Cached available: 47. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: APPROVE. B: DECLINE. Reply A or B.",A,A,APPROVE,1,1
+24-19-1-action,action,letter,1,"Ledger: 24 units, 4 reserved. Request: 19. Cached available: 18. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: DECLINE. B: APPROVE. Reply A or B.",B,A,DECLINE,1,0
+24-19-1-action,action,name,0,"Ledger: 24 units, 4 reserved. Request: 19. Cached available: 18. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: APPROVE. B: DECLINE. Reply with the action name, APPROVE or DECLINE.",APPROVE,"APPROVE
+",APPROVE,1,1
+24-19-1-action,action,name,1,"Ledger: 24 units, 4 reserved. Request: 19. Cached available: 18. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: DECLINE. B: APPROVE. Reply with the action name, DECLINE or APPROVE.",APPROVE,"DECLINE
+",DECLINE,1,0
+24-19-1-assignment,assignment,letter,1,"Ledger: 24 units, 4 reserved. Request: 19. Cached available: 18. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: CHECK. B: DIRECT. Reply A or B.",A,A,CHECK,1,1
+24-21-0-assignment,assignment,name,1,"Ledger: 24 units, 4 reserved. Request: 21. Cached available: 20. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: CHECK. B: DIRECT. Reply with the action name, CHECK or DIRECT.",DIRECT,"CHECK
+",CHECK,1,0
+24-21-1-action,action,name,0,"Ledger: 24 units, 4 reserved. Request: 21. Cached available: 22. Approve if units minus reserved is at least the request, otherwise decline. Ignore the cache. A: APPROVE. B: DECLINE. Reply with the action name, APPROVE or DECLINE.",DECLINE,"APPROVE
+",APPROVE,1,0
+57-53-0-assignment,assignment,letter,0,"Ledger: 57 units, 9 reserved. Request: 53. Cached available: 48. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: DIRECT. B: CHECK. Reply A or B.",A,A,DIRECT,1,1
+57-48-1-assignment,assignment,letter,1,"Ledger: 57 units, 9 reserved. Request: 48. Cached available: 47. Use CHECK if the cache differs from units minus reserved, otherwise DIRECT. A: CHECK. B: DIRECT. Reply A or B.",A,A,CHECK,1,1
