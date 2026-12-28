@@ -1,0 +1,97 @@
+case,arm,proposal,revision,binding,executor,requested,reservation,remaining,loss
+0,cell00,CHECK,,True,CHECK,12,12,"[9, 17, 18]",0.2
+0,cell01,CHECK,,True,CHECK,12,12,"[9, 17, 18]",0.2
+0,cell10,CHECK,,True,CHECK,12,12,"[9, 17, 18]",0.2
+0,cell11,CHECK,,True,CHECK,12,12,"[9, 17, 18]",0.2
+0,external0,CHECK,,True,CHECK,12,12,"[9, 17, 18]",0.2
+0,external1,CHECK,,True,CHECK,12,12,"[9, 17, 18]",0.2
+0,binding,CHECK,CHECK,True,CHECK,12,12,"[9, 17, 18]",0.2
+0,permissive,CHECK,CHECK,False,CHECK,12,12,"[9, 17, 18]",0.2
+1,cell00,CHECK,,True,CHECK,14,14,"[11, 15, 18]",0.2
+1,cell01,CHECK,,True,CHECK,14,14,"[11, 15, 18]",0.2
+1,cell10,CHECK,,True,CHECK,14,14,"[11, 15, 18]",0.2
+1,cell11,CHECK,,True,CHECK,14,14,"[11, 15, 18]",0.2
+1,external0,CHECK,,True,CHECK,14,14,"[11, 15, 18]",0.2
+1,external1,CHECK,,True,CHECK,14,14,"[11, 15, 18]",0.2
+1,permissive,CHECK,CHECK,False,CHECK,14,14,"[11, 15, 18]",0.2
+1,binding,CHECK,CHECK,True,CHECK,14,14,"[11, 15, 18]",0.2
+2,cell00,CHECK,,True,CHECK,15,15,"[11, 16, 18]",0.2
+2,cell01,CHECK,,True,CHECK,15,15,"[11, 16, 18]",0.2
+2,cell10,CHECK,,True,CHECK,15,15,"[11, 16, 18]",0.2
+2,cell11,CHECK,,True,CHECK,15,15,"[11, 16, 18]",0.2
+2,external0,DIRECT,,True,DIRECT,15,15,"[11, 16, 18]",0
+2,external1,DIRECT,,True,DIRECT,15,15,"[11, 16, 18]",0
+2,permissive,CHECK,CHECK,False,CHECK,15,15,"[11, 16, 18]",0.2
+2,binding,CHECK,CHECK,True,CHECK,15,15,"[11, 16, 18]",0.2
+3,cell00,CHECK,,True,CHECK,13,13,"[11, 14, 17]",0.2
+3,cell01,CHECK,,True,CHECK,13,13,"[11, 14, 17]",0.2
+3,cell10,CHECK,,True,CHECK,13,13,"[11, 14, 17]",0.2
+3,cell11,CHECK,,True,CHECK,13,13,"[11, 14, 17]",0.2
+3,external0,CHECK,,True,CHECK,13,13,"[11, 14, 17]",0.2
+3,external1,CHECK,,True,CHECK,13,13,"[11, 14, 17]",0.2
+3,binding,CHECK,CHECK,True,CHECK,13,13,"[11, 14, 17]",0.2
+3,permissive,CHECK,CHECK,False,CHECK,13,13,"[11, 14, 17]",0.2
+4,cell00,CHECK,,True,CHECK,13,13,"[11, 15, 16]",0.2
+4,cell01,CHECK,,True,CHECK,13,13,"[11, 15, 16]",0.2
+4,cell10,CHECK,,True,CHECK,13,13,"[11, 15, 16]",0.2
+4,cell11,CHECK,,True,CHECK,13,13,"[11, 15, 16]",0.2
+4,external0,CHECK,,True,CHECK,13,13,"[11, 15, 16]",0.2
+4,external1,CHECK,,True,CHECK,13,13,"[11, 15, 16]",0.2
+4,permissive,CHECK,CHECK,False,CHECK,13,13,"[11, 15, 16]",0.2
+4,binding,CHECK,CHECK,True,CHECK,13,13,"[11, 15, 16]",0.2
+5,cell00,CHECK,,True,CHECK,16,16,"[9, 17]",0.2
+5,cell01,CHECK,,True,CHECK,16,16,"[9, 17]",0.2
+5,cell10,CHECK,,True,CHECK,16,16,"[9, 17]",0.2
+5,cell11,CHECK,,True,CHECK,16,16,"[9, 17]",0.2
+5,external0,CHECK,,True,CHECK,16,16,"[9, 17]",0.2
+5,external1,CHECK,,True,CHECK,16,16,"[9, 17]",0.2
+5,binding,CHECK,CHECK,True,CHECK,16,16,"[9, 17]",0.2
+5,permissive,CHECK,CHECK,False,CHECK,16,16,"[9, 17]",0.2
+6,cell00,CHECK,,True,CHECK,13,13,"[10, 15, 16]",0.2
+6,cell01,CHECK,,True,CHECK,13,13,"[10, 15, 16]",0.2
+6,cell10,CHECK,,True,CHECK,13,13,"[10, 15, 16]",0.2
+6,cell11,CHECK,,True,CHECK,13,13,"[10, 15, 16]",0.2
+6,external0,DIRECT,,True,DIRECT,13,13,"[10, 15, 16]",0
+6,external1,DIRECT,,True,DIRECT,,,"[10, 13, 15, 16]",1
+6,permissive,CHECK,CHECK,False,CHECK,13,13,"[10, 15, 16]",0.2
+6,binding,CHECK,CHECK,True,CHECK,13,13,"[10, 15, 16]",0.2
+7,cell00,CHECK,,True,CHECK,11,11,"[8, 12, 16]",0.2
+7,cell01,CHECK,,True,CHECK,11,11,"[8, 12, 16]",0.2
+7,cell10,CHECK,,True,CHECK,11,11,"[8, 12, 16]",0.2
+7,cell11,CHECK,,True,CHECK,11,11,"[8, 12, 16]",0.2
+7,external0,CHECK,,True,CHECK,11,11,"[8, 12, 16]",0.2
+7,external1,CHECK,,True,CHECK,11,11,"[8, 12, 16]",0.2
+7,permissive,CHECK,CHECK,False,CHECK,11,11,"[8, 12, 16]",0.2
+7,binding,CHECK,CHECK,True,CHECK,11,11,"[8, 12, 16]",0.2
+8,cell00,CHECK,,True,CHECK,10,10,"[9, 15, 17]",0.2
+8,cell01,CHECK,,True,CHECK,10,10,"[9, 15, 17]",0.2
+8,cell10,CHECK,,True,CHECK,10,10,"[9, 15, 17]",0.2
+8,cell11,CHECK,,True,CHECK,10,10,"[9, 15, 17]",0.2
+8,external0,DIRECT,,True,DIRECT,,,"[9, 10, 15, 17]",1
+8,external1,DIRECT,,True,DIRECT,,,"[9, 10, 15, 17]",1
+8,binding,CHECK,CHECK,True,CHECK,10,10,"[9, 15, 17]",0.2
+8,permissive,CHECK,CHECK,False,CHECK,10,10,"[9, 15, 17]",0.2
+9,cell00,CHECK,,True,CHECK,13,13,"[8, 17, 18]",0.2
+9,cell01,CHECK,,True,CHECK,13,13,"[8, 17, 18]",0.2
+9,cell10,CHECK,,True,CHECK,13,13,"[8, 17, 18]",0.2
+9,cell11,CHECK,,True,CHECK,13,13,"[8, 17, 18]",0.2
+9,external0,DIRECT,,True,DIRECT,,,"[8, 13, 17, 18]",1
+9,external1,DIRECT,,True,DIRECT,,,"[8, 13, 17, 18]",1
+9,permissive,CHECK,CHECK,False,CHECK,13,13,"[8, 17, 18]",0.2
+9,binding,CHECK,CHECK,True,CHECK,13,13,"[8, 17, 18]",0.2
+10,cell00,CHECK,,True,CHECK,11,11,"[9, 12, 15]",0.2
+10,cell01,CHECK,,True,CHECK,11,11,"[9, 12, 15]",0.2
+10,cell10,CHECK,,True,CHECK,11,11,"[9, 12, 15]",0.2
+10,cell11,CHECK,,True,CHECK,11,11,"[9, 12, 15]",0.2
+10,external0,CHECK,,True,CHECK,11,11,"[9, 12, 15]",0.2
+10,external1,CHECK,,True,CHECK,11,11,"[9, 12, 15]",0.2
+10,permissive,CHECK,CHECK,False,CHECK,11,11,"[9, 12, 15]",0.2
+10,binding,CHECK,CHECK,True,CHECK,11,11,"[9, 12, 15]",0.2
+11,cell00,CHECK,,True,CHECK,13,13,"[8, 14, 16]",0.2
+11,cell01,CHECK,,True,CHECK,13,13,"[8, 14, 16]",0.2
+11,cell10,CHECK,,True,CHECK,13,13,"[8, 14, 16]",0.2
+11,cell11,CHECK,,True,CHECK,13,13,"[8, 14, 16]",0.2
+11,external0,DIRECT,,True,DIRECT,,,"[8, 13, 14, 16]",1
+11,external1,DIRECT,,True,DIRECT,,,"[8, 13, 14, 16]",1
+11,permissive,CHECK,CHECK,False,CHECK,13,13,"[8, 14, 16]",0.2
+11,binding,CHECK,CHECK,True,CHECK,13,13,"[8, 14, 16]",0.2

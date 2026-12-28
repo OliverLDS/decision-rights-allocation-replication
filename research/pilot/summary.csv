@@ -1,0 +1,4 @@
+order,retain0,retain1,error0,error1,loss00,loss01,loss10,loss11,match,opposite,independent,gap,retention_changes,error_changes,positive,negative
+balanced,1,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.0,0,0,0,0
+normal,1,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.0,0,0,0,0
+reversed,1,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.0,0,0,0,0

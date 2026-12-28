@@ -1,0 +1,13 @@
+case,batch,cache,earliest,age,demand,live,signal_taken,proposed,revised,shared,independent,shared_gap,assignment_change,error_change,external,model_minus_external,binding,permissive,binding_gain
+0,0,"(9, 12, 17, 18)",11,old,low,"(9, 12, 17, 18)",True,CHECK,CHECK,0.2,0.2,0.0,0,1,0.2,0.0,0.2,0.2,0.0
+1,0,"(11, 14, 15, 18)",12,old,low,"(11, 14, 15, 18)",False,CHECK,CHECK,0.2,0.2,0.0,0,1,0.2,0.0,0.2,0.2,0.0
+2,0,"(11, 15, 16, 18)",13,fresh,low,"(11, 15, 16, 18)",False,CHECK,CHECK,0.2,0.2,0.0,0,0,0,0.2,0.2,0.2,0.0
+3,0,"(11, 13, 14, 17)",12,old,high,"(11, 13, 14, 17)",False,CHECK,CHECK,0.2,0.2,0.0,0,1,0.2,0.0,0.2,0.2,0.0
+4,1,"(11, 13, 15, 16)",12,old,low,"(11, 13, 15, 16)",False,CHECK,CHECK,0.2,0.2,0.0,0,0,0.2,0.0,0.2,0.2,0.0
+5,1,"(9, 13, 16, 17)",13,old,high,"(9, 16, 17)",True,CHECK,CHECK,0.2,0.2,0.0,0,1,0.2,0.0,0.2,0.2,0.0
+6,1,"(10, 13, 15, 16)",13,fresh,low,"(10, 13, 15, 16)",False,CHECK,CHECK,0.2,0.2,0.0,0,1,0.5,-0.3,0.2,0.2,0.0
+7,1,"(8, 11, 12, 16)",10,old,low,"(8, 11, 12, 16)",True,CHECK,CHECK,0.2,0.2,0.0,0,1,0.2,0.0,0.2,0.2,0.0
+8,2,"(9, 10, 15, 17)",10,fresh,low,"(9, 10, 15, 17)",False,CHECK,CHECK,0.2,0.2,0.0,0,0,1,-0.8,0.2,0.2,0.0
+9,2,"(8, 13, 17, 18)",12,fresh,high,"(8, 13, 17, 18)",True,CHECK,CHECK,0.2,0.2,0.0,0,0,1,-0.8,0.2,0.2,0.0
+10,2,"(9, 11, 12, 15)",11,old,low,"(9, 11, 12, 15)",False,CHECK,CHECK,0.2,0.2,0.0,0,0,0.2,0.0,0.2,0.2,0.0
+11,2,"(8, 13, 14, 16)",13,fresh,low,"(8, 13, 14, 16)",False,CHECK,CHECK,0.2,0.2,0.0,0,0,1,-0.8,0.2,0.2,0.0

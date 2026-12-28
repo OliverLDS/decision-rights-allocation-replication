@@ -1,0 +1,182 @@
+[
+ {
+  "id": 0,
+  "batch": 0,
+  "chosen": 1,
+  "a": [
+   "INVALID",
+   "INVALID"
+  ],
+  "x": [
+   "12",
+   "17"
+  ],
+  "revision": "INVALID",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": 1,
+  "batch": 0,
+  "chosen": 1,
+  "a": [
+   "INVALID",
+   "INVALID"
+  ],
+  "x": [
+   "14",
+   "15"
+  ],
+  "revision": "INVALID",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": 2,
+  "batch": 0,
+  "chosen": 1,
+  "a": [
+   "INVALID",
+   "INVALID"
+  ],
+  "x": [
+   "15",
+   "15"
+  ],
+  "revision": "INVALID",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": 3,
+  "batch": 0,
+  "chosen": 0,
+  "a": [
+   "INVALID",
+   "INVALID"
+  ],
+  "x": [
+   "13",
+   "14"
+  ],
+  "revision": "INVALID",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": 4,
+  "batch": 1,
+  "chosen": 1,
+  "a": [
+   "INVALID",
+   "INVALID"
+  ],
+  "x": [
+   "INVALID",
+   "15"
+  ],
+  "revision": "INVALID",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": 5,
+  "batch": 1,
+  "chosen": 1,
+  "a": [
+   "INVALID",
+   "INVALID"
+  ],
+  "x": [
+   "INVALID",
+   "16"
+  ],
+  "revision": "INVALID",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": 6,
+  "batch": 1,
+  "chosen": 0,
+  "a": [
+   "INVALID",
+   "INVALID"
+  ],
+  "x": [
+   "13",
+   "INVALID"
+  ],
+  "revision": "INVALID",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": 7,
+  "batch": 1,
+  "chosen": 0,
+  "a": [
+   "INVALID",
+   "INVALID"
+  ],
+  "x": [
+   "11",
+   "INVALID"
+  ],
+  "revision": "INVALID",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": 8,
+  "batch": 2,
+  "chosen": 1,
+  "a": [
+   "INVALID",
+   "INVALID"
+  ],
+  "x": [
+   "INVALID",
+   "INVALID"
+  ],
+  "revision": "INVALID",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": 9,
+  "batch": 2,
+  "chosen": 0,
+  "a": [
+   "INVALID",
+   "INVALID"
+  ],
+  "x": [
+   "INVALID",
+   "INVALID"
+  ],
+  "revision": "INVALID",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": 10,
+  "batch": 2,
+  "chosen": 0,
+  "a": [
+   "INVALID",
+   "INVALID"
+  ],
+  "x": [
+   "INVALID",
+   "INVALID"
+  ],
+  "revision": "INVALID",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": 11,
+  "batch": 2,
+  "chosen": 0,
+  "a": [
+   "INVALID",
+   "INVALID"
+  ],
+  "x": [
+   "INVALID",
+   "INVALID"
+  ],
+  "revision": "INVALID",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ }
+]

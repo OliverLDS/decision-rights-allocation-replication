@@ -1,0 +1,41 @@
+label,batch,source,call_size,finish,eligible,complete
+0,0,recovered-0-0,48,length,12,0
+0,1,recovered-0-0,48,length,0,0
+0,2,recovered-0-0,48,length,12,0
+0,3,recovered-0-0,48,length,12,0
+0,4,batch12-4-0,12,length,12,0
+0,5,batch12-5-0,12,length,12,0
+0,6,batch12-6-0,12,stop,12,12
+0,7,batch12-7-0,12,length,12,0
+50,0,batch12-0-50,12,length,12,0
+50,1,,0,no proposal,0,0
+50,2,batch12-2-50,12,length,12,0
+50,3,batch12-3-50,12,stop,12,12
+50,4,batch12-4-50,12,length,12,0
+50,5,batch12-5-50,12,stop,12,12
+50,6,batch12-6-50,12,stop,12,12
+50,7,batch12-7-50,12,length,12,0
+60,0,batch12-0-60,12,stop,12,12
+60,1,,0,no proposal,0,0
+60,2,batch12-2-60,12,stop,12,12
+60,3,batch12-3-60,12,stop,12,12
+60,4,batch12-4-60,12,length,12,0
+60,5,batch12-5-60,12,stop,12,12
+60,6,batch12-6-60,12,stop,12,12
+60,7,batch12-7-60,12,stop,12,12
+80,0,batch12-0-80,12,stop,12,12
+80,1,,0,no proposal,0,0
+80,2,batch12-2-80,12,stop,12,12
+80,3,batch12-3-80,12,stop,12,12
+80,4,batch12-4-80,12,stop,12,12
+80,5,batch12-5-80,12,stop,12,12
+80,6,batch12-6-80,12,stop,12,12
+80,7,batch12-7-80,12,stop,12,12
+95,0,recovered-0-95,48,length,12,0
+95,1,recovered-0-95,48,length,0,0
+95,2,recovered-0-95,48,length,12,0
+95,3,recovered-0-95,48,length,12,0
+95,4,recovered-1-95,48,stop,12,12
+95,5,recovered-1-95,48,stop,12,12
+95,6,recovered-1-95,48,stop,12,12
+95,7,recovered-1-95,48,stop,12,12
